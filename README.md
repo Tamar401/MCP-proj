@@ -18,6 +18,8 @@ User -> host.py (chat loop, GPT-4o)
 
 ## Tools
 
+![The tools discovered on each MCP server](screenshot.png)
+
 | Server | Tool | Purpose |
 |---|---|---|
 | USA | `get_alerts_in_USA(state)` | Active weather alerts for a two-letter state code |
